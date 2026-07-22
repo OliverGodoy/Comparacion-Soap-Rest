@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:tns="http://tutorial.example.com/soap/suma"
+           targetNamespace="http://tutorial.example.com/soap/suma"
+           elementFormDefault="qualified">
+
+    <xs:element name="sumaRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="numero1" type="xs:double"/>
+                <xs:element name="numero2" type="xs:double"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="sumaResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="resultado" type="xs:double"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

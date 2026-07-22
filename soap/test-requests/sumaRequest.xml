@@ -1,0 +1,10 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:sum="http://tutorial.example.com/soap/suma">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <sum:sumaRequest>
+            <sum:numero1>90</sum:numero1>
+            <sum:numero2>3</sum:numero2>
+        </sum:sumaRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
